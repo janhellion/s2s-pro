@@ -1,0 +1,9 @@
+*.pyc
+__pycache__/
+.env
+sldl
+cat
+*.mp3
+*.flac
+s2s_journal.log
+config/

@@ -1,0 +1,16 @@
+services:
+  s2s-pro:
+    build: .
+    container_name: s2s-pro
+    ports:
+      - "7681:7681"
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
+    volumes:
+      - ./output:/root/Music/s2s
+      - ./csv:/csv
+    environment:
+      - SLDL_USER=your_username
+      - SLDL_PASS=your_password
+      - TERM=xterm-256color
